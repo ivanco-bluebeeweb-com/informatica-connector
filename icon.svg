@@ -1,11 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <defs>
-    <linearGradient id="convertk-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2563EB"/>
-      <stop offset="1" stop-color="#1D4ED8"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="url(#convertk-bg)"/>
-  <circle cx="32" cy="32" r="16" fill="white" opacity="0.9"/>
-  <text x="32" y="38" font-size="18" font-family="sans-serif" font-weight="bold" text-anchor="middle" fill="#1D4ED8">CO</text>
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M59.1255 71.8502L88.0013 87.9972L89.0778 75.7206L81.0605 67.1815L69.2292 65.2281L59.1255 71.8502Z" fill="#FF4D00"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M63.9995 15.9998L88.0009 87.9978L112 63.9971L63.9995 15.9998Z" fill="#FF7D00"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M60.1384 54.1334L59.1265 71.8507L96.0094 63.999L60.1384 54.1334Z" fill="#001AFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M41.6292 89.6281L46.4028 83.2358L45.544 75.5555L33.7833 67.9235L16.001 64.0006L41.6292 89.6281Z" fill="#E23400"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16 64L45.5431 75.5549L61.4042 18.5991L16 64Z" fill="#FF4D00"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M45.5438 75.5553L41.6289 89.6279L63.9994 112L85.0212 90.9806L45.5438 75.5553Z" fill="#FF7D00"/>
 </svg>
